@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ✅ YOUR ICON AS FAVICON -->
+<link rel="icon" href="https://media.discordapp.net/attachments/1421938351467925604/1450178000623763587/BG.png?format=webp&quality=lossless">
+
+<title>Roblox GFX Commissions</title>
+
+<style>
+body{
+  margin:0;
+  font-family:system-ui,Segoe UI,Roboto;
+  background:#0c0f1e;
+  color:#eef1ff;
+}
+.wrapper{
+  max-width:1100px;
+  margin:auto;
+  padding:60px 30px;
+}
+.card{
+  background:#151a36;
+  border-radius:22px;
+  padding:40px;
+  box-shadow:0 30px 80px rgba(0,0,0,.45);
+}
+.logo{
+  width:120px;
+  height:120px;
+  border-radius:28px;
+  margin-bottom:20px;
+  object-fit:cover;
+  box-shadow:0 20px 50px rgba(0,0,0,.5);
+}
+h1{
+  font-size:46px;
+  margin:0 0 12px;
+}
+.sub{
+  font-size:18px;
+  color:#b8c0ff;
+  max-width:720px;
+}
+.price{
+  font-size:64px;
+  font-weight:900;
+  color:#7cffc7;
+  margin:30px 0;
+}
+.actions{
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+}
+button,a.btn{
+  padding:14px 20px;
+  border-radius:14px;
+  font-weight:800;
+  border:none;
+  cursor:pointer;
+  text-decoration:none;
+  background:#7c5cff;
+  color:white;
+}
+.alt{
+  background:#2ee6a6;
+  color:#002018;
+}
+button:hover,a.btn:hover{opacity:.9}
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+  margin-top:40px;
+}
+h2{margin-top:0}
+p{color:#b8c0ff;line-height:1.7}
+
+.toast{
+  position:fixed;
+  bottom:25px;
+  left:50%;
+  transform:translateX(-50%);
+  background:#2ee6a6;
+  color:#002018;
+  padding:12px 22px;
+  border-radius:999px;
+  font-weight:900;
+  display:none;
+}
+
+@media(max-width:800px){
+  .grid{grid-template-columns:1fr}
+  h1{font-size:36px}
+  .price{font-size:52px}
+}
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+
+  <div class="card">
+    <!-- 🔥 LOGO -->
+    <img class="logo"
+      src="https://media.discordapp.net/attachments/1421938351467925604/1450178000623763587/BG.png?format=webp&quality=lossless"
+      alt="GFX Logo">
+
+    <h1>Roblox GFX Commissions</h1>
+    <div class="sub">
+      High-quality Roblox GFX for profile pictures, thumbnails, banners and ads.
+      Clean lighting, smooth renders, professional results.
+    </div>
+
+    <div class="price">200 Robux</div>
+
+    <div class="actions">
+      <a class="btn" href="https://www.roblox.com/users/8234765450/profile" target="_blank">
+        View Roblox Profile
+      </a>
+      <button class="alt" onclick="copyText('PrincessMajestic')">
+        Copy Discord
+      </button>
+      <button onclick="copyText('https://www.roblox.com/users/8234765450/profile')">
+        Copy Profile Link
+      </button>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>What you get</h2>
+      <p>
+        • 1 high-quality PNG render<br>
+        • Clean lighting & shading<br>
+        • Simple or transparent background<br>
+        • Fast delivery via Discord<br>
+        • Minor revisions if needed
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>How to order</h2>
+      <p>
+        1. Add me on Discord: <b>PrincessMajestic</b><br>
+        2. Send your Roblox username<br>
+        3. Tell me the GFX type & details<br>
+        4. Pay <b>200 Robux</b> (method discussed)
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<div class="toast" id="toast">Copied</div>
+
+<script>
+function copyText(text){
+  navigator.clipboard.writeText(text);
+  const t=document.getElementById("toast");
+  t.style.display="block";
+  setTimeout(()=>t.style.display="none",1500);
+}
+</script>
+
+</body>
+</html>
